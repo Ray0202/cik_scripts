@@ -1,0 +1,9 @@
+[
+  {
+    "label": "LLMP_Llama3_70B_vLLM",
+    "method": "llmp",
+    "llm": "llama-3-70B-instruct-vllm",
+    "use_context": true,
+    "max_parallel": 1
+  }
+]

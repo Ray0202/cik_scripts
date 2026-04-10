@@ -1,0 +1,9 @@
+[
+  {
+    "label": "LLMP_Qwen25_7B_vLLM",
+    "method": "llmp",
+    "llm": "qwen2.5-7B-instruct-vllm",
+    "use_context": true,
+    "max_parallel": 1
+  }
+]
